@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities for this app */
+@layer base {
+  body {
+    @apply m-0 bg-clinic-bg text-clinic-text font-sans;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply min-h-screen flex flex-col;
+  }
+
+  .app-main {
+    @apply flex-1 px-4 py-6 max-w-5xl mx-auto w-full;
+  }
+
+  .card {
+    @apply bg-white rounded-xl p-4 mb-3 border border-slate-200 shadow-card;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-clinic-primary px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-clinic-primaryDark hover:shadow-soft transition;
+  }
+
+  .btn-link {
+    @apply text-xs font-medium text-clinic-primary hover:text-clinic-primaryDark underline-offset-2 hover:underline bg-transparent border-none cursor-pointer;
+  }
+
+  .input-field {
+    @apply rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-clinic-primary focus:border-transparent;
+  }
+
+  .select-field {
+    @apply rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-clinic-primary focus:border-transparent;
+  }
+
+  .label-text {
+    @apply text-xs font-medium text-slate-600;
+  }
+}
